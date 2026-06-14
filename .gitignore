@@ -1,0 +1,17 @@
+# Ignore massive OS images and GNS3 firmware binaries
+*.iso
+*.image
+*.vhd
+*.vhdx
+*.qcow2
+*.vdi
+*.vmdk
+
+# OS specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE files
+.vscode/
+.idea/
